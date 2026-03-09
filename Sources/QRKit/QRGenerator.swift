@@ -13,6 +13,7 @@ public enum QRGeneratorError: Error, CustomStringConvertible {
     case invalidInput
     case renderFailed
     case logoLoadFailed(URL)
+    case verificationFailed
 
     public var description: String {
         switch self {
@@ -20,6 +21,7 @@ public enum QRGeneratorError: Error, CustomStringConvertible {
         case .invalidInput: "Invalid input string"
         case .renderFailed: "Failed to render QR code image"
         case .logoLoadFailed(let url): "Failed to load logo from \(url.path)"
+        case .verificationFailed: "QR code is not decodable. Try reducing --logo-size or simplifying --style."
         }
     }
 }

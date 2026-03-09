@@ -27,6 +27,10 @@ public enum QRKit {
         SVGRenderer().renderString(qrCode)
     }
 
+    public static func renderPDF(_ qrCode: QRCode, to url: URL) throws {
+        try PDFRenderer().render(qrCode, to: url)
+    }
+
     public static func copyToPasteboard(_ qrCode: QRCode) throws {
         try PasteboardRenderer().render(qrCode)
     }
