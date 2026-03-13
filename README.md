@@ -5,7 +5,7 @@ A command line tool to generate QR codes for macOS, written in Swift.
 ## Install
 
 ```bash
-git clone https://github.com/yourusername/qr.git
+git clone https://github.com/q231950/qr.git
 cd qr
 swift build -c release
 cp .build/release/qr /usr/local/bin/qr
